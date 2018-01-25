@@ -1,6 +1,6 @@
 * Every bot should be contained in a single `.q` file
 * Worker process will load all bots `.q` files (from a specific directory)
-* bot should be contained within own namespace (e.g. BTCBOT wouldn't change anything outside of `.btc`
+* bot should be contained within own namespace (e.g. BTCBOT wouldn't change anything outside of `.btc`)
 * bot should use a callback provided by the worker in order to register itself with main process
   * This callback should be passed several elements:
     - worker name (e.g. "BTCBOT")
